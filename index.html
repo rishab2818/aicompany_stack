@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Stack — Comprehensive Research</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+
+    <section class="card">
+      <h1>AI Stack</h1>
+      <p></p>
+    </section>
+
+    <section class="card">
+      <h2>Executive Overview</h2>
+      <p>Constraint shifts decide value: 2022–23 (accelerators, HBM), 2024–25 (optics, transformers, interconnection), next (advanced packaging slots, substrates, permits, and power). Winners either own the bottleneck or remove it faster and cheaper.</p>
+    </section>
+
+    <section class="card">
+      <h2>Layers (Root → Applications)</h2>
+      <h3>Wafers, gases, chemicals</h3>
+      <ul>
+        <li>What/why: 300 mm wafers and ultra‑pure materials enable nanoscale features; impurities kill yield.</li>
+        <li>How: Czochralski silicon; high‑purity gases (neon/fluorine); photoresists; CMP slurries; filtration.</li>
+        <li>Alternatives: For frontier logic, none. SiC/GaN are for power/RF, not AI GPUs.</li>
+        <li>Geography/cost: Japan leads in resists; US/EU/TW/KR spread for materials. Small cost, huge leverage.</li>
+        <li>Companies: Shin‑Etsu, SUMCO, GlobalWafers, Siltronic, SK Siltron; Linde, Air Liquide, Air Products; JSR, TOK, Shin‑Etsu Chemical, DuPont, Merck KGaA; Entegris.</li>
+      </ul>
+      <h3>Masks, optics, precision parts</h3>
+      <ul>
+        <li>What/why: Reticles and EUV optics set pattern fidelity; ceramics/quartz/graphite keep tools stable.</li>
+        <li>How: E‑beam writers for masks; multilayer mirrors for EUV; low‑CTE parts.</li>
+        <li>Alternatives: Multiple patterning if EUV constrained (slower, costlier).</li>
+        <li>Companies: HOYA, AGC; Carl Zeiss SMT; Heraeus, Ferrotec, Kyocera, CoorsTek, Morgan Advanced Materials, Toyo Tanso.</li>
+      </ul>
+      <h3>Tools and subsystems</h3>
+      <ul>
+        <li>What: Lithography (ASML), deposition/etch (Applied Materials, Lam, Tokyo Electron), inspection (KLA).</li>
+        <li>Subsystems: vacuum (Edwards, Pfeiffer, Ebara), RF/power/gas (Advanced Energy, MKS, Ichor).</li>
+      </ul>
+      <h3>Foundries, advanced packaging, substrates</h3>
+      <ul>
+        <li>What/why: 2.5D/3D packaging puts HBM near compute; ABF substrates route huge IO.</li>
+        <li>Alternatives: More on‑die SRAM (limited), off‑package DRAM (too slow). Packaging is the path.</li>
+        <li>Companies: TSMC, Samsung, Intel; ASE, Amkor, SPIL, JCET, Tongfu; Ajinomoto (ABF), Ibiden, Unimicron, Nan Ya PCB, Shinko, AT&S.</li>
+      </ul>
+      <h3>Compute, memory, servers, power</h3>
+      <ul>
+        <li>What: NVIDIA/AMD/Intel accelerators; HBM from SK hynix/Samsung/Micron; stable VRMs/PSUs/connectors.</li>
+        <li>OEM/ODMs: Supermicro, Dell, HPE, Lenovo, Inspur, Gigabyte; Quanta, Wiwynn, Inventec, Foxconn, Pegatron, MiTAC.</li>
+      </ul>
+      <h3>Networking & optics</h3>
+      <ul>
+        <li>What: Switch silicon (Broadcom, NVIDIA), NICs/DPUs; optics modules (Coherent, Lumentum, InnoLight, Eoptolink, Accelink); PAM4 DSPs (Marvell, Broadcom); fiber (Corning, Prysmian, Nexans).</li>
+        <li>Alternatives: InfiniBand vs AI‑Ethernet; co‑packaged optics emerging.</li>
+      </ul>
+      <h3>Storage & controllers</h3>
+      <ul>
+        <li>What: NVMe SSDs for hot data; HDD for bulk. Controllers (Phison, Silicon Motion, Marvell). HDD parts (Nidec, TDK).</li>
+      </ul>
+      <h3>Data centers: power, cooling, real estate</h3>
+      <ul>
+        <li>Operators: Equinix, Digital Realty; private: QTS, Switch, Vantage, STACK, CyrusOne, Yondr, STT GDC, NTT GDC.</li>
+        <li>Cooling majors: Vertiv, Schneider, Stulz, Munters; components Boyd, Alfa Laval, SPX, Danfoss, Grundfos, Ebara, KSB.</li>
+      </ul>
+      <h3>Energy providers & on‑site</h3>
+      <ul>
+        <li>Utilities/IPPs: NextEra, Duke, Dominion, Constellation, RWE, Iberdrola/Avangrid, Enel, Ørsted, Statkraft, Vattenfall, Fortum, NTPC, Tata Power, Adani Energy.</li>
+        <li>On‑site & storage: Bloom, GE Vernova, Siemens Energy, Cummins, Caterpillar; Tesla, CATL, BYD, LGES, Fluence, Wärtsilä, Powin.</li>
+        <li>Grid gear/transmission: Hitachi Energy, Siemens Energy, GE Vernova, Schneider, Eaton, ABB; EPCs Quanta, MYR Group, MasTec; HVDC Prysmian, NKT, Nexans.</li>
+      </ul>
+      <h3>Telecom infrastructure</h3>
+      <ul>
+        <li>Towercos: American Tower, Crown Castle, SBA, Indus, Helios, IHS.</li>
+        <li>Fiber/Backbone: Zayo, Lumen, Crown Castle Fiber, euNetworks, Colt, Tata Communications, Airtel; Subsea: ASN (Nokia), SubCom, NEC.</li>
+      </ul>
+      <h3>Software: training, serving, retrieval, monitoring</h3>
+      <ul>
+        <li>Frameworks: PyTorch, TensorFlow, JAX; Serving: Triton/TensorRT‑LLM, vLLM; Retrieval: LangChain, LlamaIndex; Vectors: Milvus, Weaviate, Pinecone, Qdrant, Elastic, pgvector, Redis.</li>
+        <li>Observability/MLOps: Weights & Biases, MLflow, Arize, WhyLabs, Seldon; feature stores: Tecton.</li>
+      </ul>
+      <h3>Decommissioning (ITAD)</h3>
+      <ul>
+        <li>Process: certified erase → parts harvest → resale or recycle; avoid data risk and recover value.</li>
+        <li>Illustrative costs: accelerator handling $500–$1,500; server $50–$150; HDD shred $3–$8. Residual values are cyclical.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Comparative Advantage — AI Infra vs Traditional Cloud</h2>
+      <ul>
+        <li>AI needs higher power density, faster east‑west traffic, and tighter server coupling; more spend on accelerators, optics, cooling, and high‑voltage gear.</li>
+        <li>Traditional cloud spreads budget across CPUs, storage, and north‑south traffic; AI shifts to GPU/HBM and fabric bandwidth.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Second‑Order Effects</h2>
+      <ul>
+        <li>Telecom: peering congestion → metro/backbone fiber upgrades and new subsea landings.</li>
+        <li>Real estate: parcels near substations/fiber POPs appreciate; brownfield industrial sites with power become attractive.</li>
+        <li>Talent: EDA engineers, power/cooling experts, and fabric architects become growth bottlenecks in some regions.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Open‑Source vs Proprietary Models</h2>
+      <ul>
+        <li>Open‑source (Llama, Mistral‑style releases, DeepSeek variants): faster iteration, local control, lower API opex; needs in‑house ops and evaluation.</li>
+        <li>Proprietary APIs (OpenAI, Anthropic, Google): frontier performance and managed reliability; usage‑based cost; vendor lock‑in risks.</li>
+        <li>Practical: many teams blend both—open models for private data tasks, proprietary for frontier‑quality tasks.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Energy & Carbon by Country/Region (indicative)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Region</th><th>$/MWh</th><th>Carbon (gCO₂/kWh)</th><th>Earliest added capacity</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>US — Texas (ERCOT)</td><td>$30–50</td><td>350–450</td><td>Mid‑decade</td><td>Fast zones; curtailment risk</td></tr>
+            <tr><td>US — Virginia (PJM)</td><td>$50–80</td><td>300–400</td><td>Late‑decade</td><td>Transmission constrained; high fiber</td></tr>
+            <tr><td>US — Midwest (MISO)</td><td>$35–55</td><td>400–500</td><td>Mid‑decade</td><td>New wind; land available</td></tr>
+            <tr><td>US — Southeast</td><td>$40–60</td><td>300–450</td><td>Mid‑decade</td><td>Growing campuses</td></tr>
+            <tr><td>Nordics</td><td>$20–40</td><td>&lt;50</td><td>Ongoing</td><td>Hydro/nuclear; cool climate</td></tr>
+            <tr><td>Canada (Quebec/Ontario)</td><td>$20–40</td><td>&lt;50</td><td>Mid‑decade</td><td>Hydro/nuclear; queues</td></tr>
+            <tr><td>Ireland</td><td>$70–110</td><td>~300</td><td>Case‑by‑case</td><td>Planning + grid constraints</td></tr>
+            <tr><td>UK — London region</td><td>$80–120</td><td>200–300</td><td>Late‑decade</td><td>Urban grid tight</td></tr>
+            <tr><td>Germany</td><td>$60–100</td><td>250–400</td><td>Mid/late‑decade</td><td>Permitting length</td></tr>
+            <tr><td>France</td><td>$50–80</td><td>&lt;100</td><td>Ongoing</td><td>Nuclear heavy</td></tr>
+            <tr><td>Spain</td><td>$45–70</td><td>150–300</td><td>Mid‑decade</td><td>Wind/solar growth</td></tr>
+            <tr><td>Italy</td><td>$70–110</td><td>250–400</td><td>Late‑decade</td><td>Permitting</td></tr>
+            <tr><td>Japan</td><td>$90–140</td><td>300–500</td><td>Late‑decade</td><td>Imported fuels; restarts</td></tr>
+            <tr><td>Korea</td><td>$70–110</td><td>400–500</td><td>Mid‑decade</td><td>Nuclear + imports</td></tr>
+            <tr><td>Australia — East</td><td>$60–100</td><td>500–700</td><td>Mid‑decade</td><td>Coal retirements</td></tr>
+            <tr><td>Brazil — South/Southeast</td><td>$30–60</td><td>&lt;150</td><td>Ongoing</td><td>Hydro heavy</td></tr>
+            <tr><td>India (metros)</td><td>$50–90</td><td>500–700</td><td>Mid‑decade</td><td>State contracts vary</td></tr>
+            <tr><td>Middle East (KSA/UAE)</td><td>$30–50</td><td>200–350</td><td>Mid‑decade</td><td>IPP renewables + gas</td></tr>
+            <tr><td>China (coastal)</td><td>$40–70</td><td>500–700</td><td>Ongoing</td><td>Coal + growing nuclear/wind</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>SMR & Life‑Extension — Project Windows</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Country</th><th>Focus</th><th>Earliest window (indicative)</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Canada</td><td>BWRX‑300 at Darlington</td><td>Late‑decade</td><td>Follow‑ons early‑2030s</td></tr>
+            <tr><td>United States</td><td>Life‑extension/uprates; pilot SMRs</td><td>Late‑decade to early‑2030s</td><td>Licensing/financing dependent</td></tr>
+            <tr><td>United Kingdom</td><td>Rolls‑Royce SMR</td><td>Early‑2030s</td><td>Approvals/site selection key</td></tr>
+            <tr><td>Poland</td><td>BWRX‑300 industrial</td><td>~2030</td><td>Permitting + transmission</td></tr>
+            <tr><td>Romania</td><td>Modular projects</td><td>Early‑2030s</td><td>Financing + site readiness</td></tr>
+            <tr><td>Japan</td><td>Restarts/uprates; modular discussions</td><td>Regulator‑dependent</td><td>Policy acceptance matters</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Lifecycle — Order to Power‑On</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Stage</th><th>Typical time</th><th>Key dependencies</th></tr></thead>
+          <tbody>
+            <tr><td>Accelerator allocations</td><td>Weeks–months</td><td>Vendor cycles; contracts</td></tr>
+            <tr><td>Advanced packaging slots</td><td>6–12+ months</td><td>Foundry/OSAT; substrate supply</td></tr>
+            <tr><td>Optics/NIC/switch orders</td><td>4–12 weeks</td><td>Module & DSP lead times</td></tr>
+            <tr><td>Shell & power design</td><td>2–6 months</td><td>Permits; transformer/switchgear</td></tr>
+            <tr><td>Interconnection & substation</td><td>12–24+ months</td><td>Utility queue; EPC labor</td></tr>
+            <tr><td>Fit‑out & install</td><td>4–12 weeks</td><td>Logistics; testing</td></tr>
+            <tr><td>Bring‑up & soak</td><td>2–6 weeks</td><td>Firmware; monitoring</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Capex/Opex — Per MW Ranges (indicative)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Model</th><th>Capex range ($/MW)</th><th>Opex sensitivity</th><th>PUE</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Hyperscaler</td><td>$8–15M/MW</td><td>Power price; utilization</td><td>~1.10–1.20</td><td>Heavy optics + custom servers</td></tr>
+            <tr><td>GPU cloud</td><td>$6–12M/MW</td><td>Power price; allocations</td><td>~1.15–1.30</td><td>Moves fast to ready sites</td></tr>
+            <tr><td>Colo REIT</td><td>$4–8M/MW (shell + power)</td><td>Power contracts</td><td>~1.20–1.35</td><td>Tenant‑provided IT gear</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Ranges are indicative and vary by design, region, and timing.</p>
+    </section>
+
+    <section class="card">
+      <h2>Quantitative Notes</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Metric</th><th>Typical range</th><th>Why it matters</th></tr></thead>
+          <tbody>
+            <tr><td>Transformer lead time</td><td>12–24 months</td><td>Controls schedule in power‑limited regions</td></tr>
+            <tr><td>Switchgear lead time</td><td>8–18 months</td><td>Defines electrical room schedule</td></tr>
+            <tr><td>800 G optics module lead time</td><td>8–20 weeks</td><td>Affects scale‑out pace</td></tr>
+            <tr><td>Advanced packaging slots</td><td>6–12+ months</td><td>Gates usable accelerator supply</td></tr>
+            <tr><td>Rack density</td><td>Air 10–30 kW; RDHX 30–60 kW; Liquid 60–120 kW+</td><td>Cooling design and cost</td></tr>
+            <tr><td>PUE (efficient new build)</td><td>1.10–1.30</td><td>Impacts opex and carbon</td></tr>
+            <tr><td>Serving throughput tuning</td><td>~2–4× over naive</td><td>Reduces $/M tokens at same latency</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Regional Notes & Winner Regions</h2>
+      <ul>
+        <li>US: ERCOT faster in some zones; PJM varies; Northern Virginia fiber‑rich but power constrained; Midwest/Southeast land + power.</li>
+        <li>Europe: Nordics low‑carbon + cool; Ireland/Netherlands planning‑tight; Germany longer permits; UK London power tight.</li>
+        <li>India: Mumbai/Chennai/Hyderabad/Noida scaling; subsea landings help; state rules matter.</li>
+        <li>Middle East: UAE/KSA pair data centers with IPPs; landings expanding.</li>
+        <li>Southeast Asia: Singapore selective; Johor overflow with cross‑border fiber.</li>
+        <li>Canada: Quebec/Ontario hydro/nuclear; new lines set pace.</li>
+        <li>China: coastal grids coal‑heavy with growing nuclear/wind; local ecosystems (SMIC, YMTC, Huawei Ascend, Biren, Cambricon).</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Region</th><th>Power cost</th><th>Fiber density</th><th>Permitting speed</th><th>Political risk</th><th>Talent</th></tr></thead>
+          <tbody>
+            <tr><td>US — Texas</td><td>Low</td><td>High</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+            <tr><td>US — Virginia</td><td>Medium</td><td>Very high</td><td>Low</td><td>Medium</td><td>High</td></tr>
+            <tr><td>Nordics</td><td>Very low</td><td>Medium</td><td>High</td><td>Low</td><td>Medium</td></tr>
+            <tr><td>Canada (Quebec)</td><td>Very low</td><td>Medium</td><td>High</td><td>Low</td><td>Medium</td></tr>
+            <tr><td>Europe (Germany)</td><td>Medium</td><td>High</td><td>Low</td><td>Low</td><td>High</td></tr>
+            <tr><td>India metros</td><td>Medium‑high</td><td>Medium</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+            <tr><td>Middle East</td><td>Low</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+            <tr><td>China coastal</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td><td>High</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Policy Snapshots</h2>
+      <ul>
+        <li>Ireland: approvals paced with grid balance and renewable plans; selective data center slots.</li>
+        <li>Singapore: controlled new capacity; cross‑border solutions with Johor; strong efficiency requirements.</li>
+        <li>Virginia (US): transmission upgrades and permitting timelines shape builds in Northern Virginia.</li>
+        <li>EU (frontier chips/tools): export control alignment; country‑specific water/environment rules.</li>
+        <li>India: incentives for electronics/semiconductor manufacturing; state‑level land and power policies matter.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Risk Heatmap (qualitative)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Risk</th><th>US — Texas</th><th>US — Virginia</th><th>Nordics</th><th>Germany</th><th>India metros</th><th>Middle East</th><th>China coastal</th></tr></thead>
+          <tbody>
+            <tr><td>Power availability</td><td>Medium</td><td>High</td><td>Low</td><td>Medium</td><td>Medium</td><td>Low</td><td>Medium</td></tr>
+            <tr><td>Interconnection delay</td><td>Medium</td><td>High</td><td>Low</td><td>High</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+            <tr><td>Cooling/water constraints</td><td>Medium</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium‑High</td><td>Low‑Medium</td><td>Medium</td></tr>
+            <tr><td>Geopolitical</td><td>Low</td><td>Low</td><td>Low</td><td>Low</td><td>Medium</td><td>Medium</td><td>High</td></tr>
+            <tr><td>Supply chain (optics/packaging)</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium</td></tr>
+            <tr><td>Policy/regulatory change</td><td>Medium</td><td>Medium</td><td>Low</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Medium‑High</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Market Structure & Shares (indicative)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Segment</th><th>Leaders</th><th>Approx. share</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>EUV lithography</td><td>ASML</td><td>~100%</td><td>Single supplier at frontier</td></tr>
+            <tr><td>EUV optics</td><td>Carl Zeiss SMT</td><td>~100%</td><td>Exclusive optics partner</td></tr>
+            <tr><td>Reticle blanks (high‑end)</td><td>HOYA; AGC</td><td>~100% combined</td><td>Duopoly at advanced nodes</td></tr>
+            <tr><td>HBM</td><td>SK hynix; Samsung; Micron</td><td>~50–60 / ~25–35 / ~10–20%</td><td>Ranges shift by generation</td></tr>
+            <tr><td>AI accelerators</td><td>NVIDIA; AMD; Intel</td><td>~75–85% / ~10–20% / small</td><td>By delivered high‑end units</td></tr>
+            <tr><td>PAM4 optics DSPs</td><td>Marvell; Broadcom</td><td>~90–100% combined</td><td>High‑end pluggables</td></tr>
+            <tr><td>ABF dielectric films</td><td>Ajinomoto</td><td>&gt;90%</td><td>Near‑monopoly at high‑end</td></tr>
+            <tr><td>Build‑up substrates (advanced)</td><td>Unimicron; Ibiden; Nan Ya PCB; Shinko; AT&S</td><td>~70–80% combined</td><td>Varies by program</td></tr>
+            <tr><td>Switch silicon (AI Ethernet)</td><td>Broadcom; NVIDIA; Marvell</td><td>Broadcom largest</td><td>Exact shares vary by gen</td></tr>
+            <tr><td>NICs/DPUs (AI clusters)</td><td>NVIDIA; others</td><td>&gt;70% NVIDIA</td><td>Frontier deployments</td></tr>
+            <tr><td>Pluggable 800G optics</td><td>Coherent; Lumentum; InnoLight; Eoptolink; Accelink</td><td>Top‑5 &gt;60%</td><td>Fragmented beyond top tier</td></tr>
+            <tr><td>Fiber preforms/cabling</td><td>Corning; Prysmian; YOFC; Nexans</td><td>Top‑4 large</td><td>Region‑specific mixes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Indicative ranges; depends on timeframe, product mix, and definitions.</p>
+    </section>
+
+    <section class="card">
+      <h2>AI Rack — Bill of Materials (weights)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Share of rack capex</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Accelerators (GPUs/TPUs)</td><td>~65%</td><td>Dominant cost driver</td></tr>
+            <tr><td>Optics (modules, NICs, switch ports)</td><td>~10%</td><td>Rises with scale and 800G</td></tr>
+            <tr><td>Power & cooling (PSUs, PDUs, VRMs, cold plates/RDHX)</td><td>~10–15%</td><td>Higher for liquid builds</td></tr>
+            <tr><td>Servers/storage (chassis, CPUs, DRAM, SSD/HDD)</td><td>~10%</td><td>Varies with local vs networked storage</td></tr>
+            <tr><td>Cabling/racks/accessories</td><td>~2–5%</td><td>Small items add up</td></tr>
+            <tr><td>Software/integration</td><td>variable</td><td>Licenses, engineering, services</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Weights are typical; specific designs vary.</p>
+    </section>
+
+    <section class="card">
+      <h2>Decommissioning — Global E‑waste & Recovery</h2>
+      <ul>
+        <li>Flow: collection → data destruction → audit → redeploy → parts harvest → shredding → smelting/refining → certified reporting.</li>
+        <li>Recovery: copper/aluminum dominate mass; precious metals measured in grams/ton; plastics and ceramics mostly non‑recovered.</li>
+        <li>Residuals (indicative): frontier GPUs 40–90% of new price (cycle‑dependent); CPU servers 15–40%; switches 20–50%; SSDs 10–30%.</li>
+        <li>Compliance: R2/Responsible Recycling, e‑Stewards, Basel rules; chain‑of‑custody required.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Per‑Layer Geographic Advantage (indicative)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Layer</th><th>Advantaged geographies</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>EDA</td><td>US, Japan</td><td>Incumbent vendors, talent base</td></tr>
+            <tr><td>EUV lithography & optics</td><td>Netherlands, Germany</td><td>ASML + Zeiss ecosystems</td></tr>
+            <tr><td>Wafers & resists</td><td>Japan, Taiwan, Germany</td><td>Materials know‑how, quality</td></tr>
+            <tr><td>Process tools</td><td>US, Japan</td><td>Applied, Lam, TEL leadership</td></tr>
+            <tr><td>Foundry</td><td>Taiwan, Korea, US</td><td>TSMC/Samsung capacity and know‑how</td></tr>
+            <tr><td>Advanced packaging</td><td>Taiwan, Malaysia, US</td><td>OSAT clusters; CoWoS/SoIC</td></tr>
+            <tr><td>Substrates/ABF</td><td>Japan, Taiwan, Austria</td><td>ABF supply & substrate vendors</td></tr>
+            <tr><td>HBM</td><td>Korea, US</td><td>SK hynix, Samsung, Micron</td></tr>
+            <tr><td>Accelerators</td><td>US (design), Taiwan (fab)</td><td>US IP; TSMC leading nodes</td></tr>
+            <tr><td>Switch silicon</td><td>US</td><td>Broadcom/NVIDIA design</td></tr>
+            <tr><td>Optics modules</td><td>US, China</td><td>US design + China manufacturing scale</td></tr>
+            <tr><td>Fiber</td><td>US, EU, China</td><td>Preforms and cable majors</td></tr>
+            <tr><td>Data centers</td><td>US, Nordics, Canada, India, ME</td><td>Power, climate, land, fiber</td></tr>
+            <tr><td>Energy providers</td><td>US/EU utilities; ME IPPs</td><td>Capital, projects, resources</td></tr>
+            <tr><td>Telecom</td><td>US/EU/Asia</td><td>Global carriers + towercos</td></tr>
+            <tr><td>Software</td><td>US, China, India</td><td>Talent scale and ecosystems</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Companies & Market Notes</h2>
+      <p>Layers and representative companies with qualitative AI exposure and market‑cap tier (where applicable). Mix of listed and private.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Layer</th><th>Company</th><th>Listing</th><th>Role / Notes</th><th>AI exposure</th><th>Market‑cap tier</th></tr></thead>
+          <tbody>
+            <tr><td>EDA</td><td>Synopsys; Cadence; Siemens EDA</td><td>Listed</td><td>Chip design software</td><td>High</td><td>Large</td></tr>
+            <tr><td>EUV lithography</td><td>ASML</td><td>Listed</td><td>EUV scanners</td><td>Very high</td><td>Mega</td></tr>
+            <tr><td>EUV optics</td><td>Carl Zeiss SMT</td><td>Private</td><td>Precision optics</td><td>High</td><td>—</td></tr>
+            <tr><td>Wafers</td><td>Shin‑Etsu; SUMCO; GlobalWafers; Siltronic; SK Siltron</td><td>Mixed</td><td>300 mm wafers</td><td>Medium</td><td>Mid/Large</td></tr>
+            <tr><td>Industrial gases</td><td>Linde; Air Liquide; Air Products</td><td>Listed</td><td>Process gases</td><td>Medium</td><td>Large/Mega</td></tr>
+            <tr><td>Chemicals/resists</td><td>JSR; TOK; Shin‑Etsu Chemical; DuPont; Merck KGaA; Entegris</td><td>Listed</td><td>Resists/filtration</td><td>Medium‑high</td><td>Mid/Large</td></tr>
+            <tr><td>Reticle blanks</td><td>HOYA; AGC</td><td>Listed</td><td>Mask blanks</td><td>High</td><td>Large</td></tr>
+            <tr><td>Process tools</td><td>Applied Materials; Lam; Tokyo Electron</td><td>Listed</td><td>Deposition/etch</td><td>Very high</td><td>Large/Mega</td></tr>
+            <tr><td>Inspection</td><td>KLA; Nova; Onto</td><td>Listed</td><td>Yield management</td><td>Very high</td><td>Large/Mid</td></tr>
+            <tr><td>Vacuum/subsystems</td><td>Edwards; Pfeiffer; Ebara; Advanced Energy; MKS; Ichor</td><td>Mixed</td><td>Vacuum/RF/gas</td><td>Medium</td><td>Mid</td></tr>
+            <tr><td>Foundry</td><td>TSMC; Samsung; Intel</td><td>Listed</td><td>Leading‑edge</td><td>Very high</td><td>Mega</td></tr>
+            <tr><td>Advanced packaging</td><td>TSMC; Samsung; Intel; ASE; Amkor; SPIL; JCET; Tongfu</td><td>Mixed</td><td>2.5D/3D; OSAT</td><td>Very high</td><td>Large/Mid</td></tr>
+            <tr><td>Substrates/ABF</td><td>Ajinomoto; Ibiden; Unimicron; Nan Ya PCB; Shinko; AT&S</td><td>Listed</td><td>Build‑up substrates</td><td>High</td><td>Mid/Large</td></tr>
+            <tr><td>HBM</td><td>SK hynix; Samsung; Micron</td><td>Listed</td><td>High‑bandwidth memory</td><td>Very high</td><td>Large/Mega</td></tr>
+            <tr><td>Accelerators</td><td>NVIDIA; AMD; Intel</td><td>Listed</td><td>GPUs/challengers</td><td>Very high</td><td>Mega</td></tr>
+            <tr><td>Custom AI chips</td><td>Google TPU; AWS Trainium/Inferentia</td><td>Mixed</td><td>Cloud‑only</td><td>Very high</td><td>—</td></tr>
+            <tr><td>Power delivery</td><td>MPS; Infineon; Renesas; TI; ADI</td><td>Listed</td><td>VRMs/controllers</td><td>Medium</td><td>Large</td></tr>
+            <tr><td>PSUs/modules</td><td>Vicor; Delta; Bel; Flex; Lite‑On; AcBel</td><td>Listed</td><td>Server power</td><td>Medium</td><td>Mid/Large</td></tr>
+            <tr><td>Interconnects</td><td>TE; Amphenol; Samtec; Molex; Luxshare; FIT</td><td>Mixed</td><td>Connectors/cables</td><td>Medium</td><td>Large/Mid</td></tr>
+            <tr><td>Server OEM/ODM</td><td>Supermicro; Dell; HPE; Lenovo; Inspur; Gigabyte; Quanta; Wiwynn; Inventec; Foxconn; Pegatron; MiTAC</td><td>Mixed</td><td>AI servers</td><td>High</td><td>Large/Mid</td></tr>
+            <tr><td>Switch silicon</td><td>Broadcom; NVIDIA; Marvell</td><td>Listed</td><td>Ethernet fabrics</td><td>Very high</td><td>Large/Mega</td></tr>
+            <tr><td>NICs/DPUs</td><td>NVIDIA; AMD Pensando; Intel</td><td>Listed</td><td>Adapters/offload</td><td>High</td><td>Large/Mega</td></tr>
+            <tr><td>Optics modules</td><td>Coherent; Lumentum; InnoLight; Eoptolink; Accelink</td><td>Mixed</td><td>400/800 G pluggables</td><td>High</td><td>Mid/Large</td></tr>
+            <tr><td>PAM4 DSPs</td><td>Marvell; Broadcom</td><td>Listed</td><td>Optics DSPs</td><td>High</td><td>Large</td></tr>
+            <tr><td>Fiber & cabling</td><td>Corning; Prysmian; Nexans</td><td>Listed</td><td>Fiber base</td><td>Medium</td><td>Large</td></tr>
+            <tr><td>CDNs/edge</td><td>Cloudflare; Akamai; Fastly</td><td>Listed</td><td>Edge distribution</td><td>Medium</td><td>Mid/Large</td></tr>
+            <tr><td>Backbone/metro</td><td>Lumen; Zayo; NTT; KDDI; Colt; Tata; Airtel</td><td>Mixed</td><td>Long‑haul/metro fiber</td><td>Medium</td><td>Large/Mid</td></tr>
+            <tr><td>REITs/operators</td><td>Equinix; Digital Realty; Keppel DC REIT</td><td>Listed</td><td>Colocation</td><td>High</td><td>Large</td></tr>
+            <tr><td>Private DC ops</td><td>QTS; Switch; Vantage; STACK; CyrusOne; Yondr; DataBank; STT GDC; NTT GDC; AirTrunk</td><td>Private</td><td>Campuses</td><td>High</td><td>—</td></tr>
+            <tr><td>Utilities/IPPs</td><td>NextEra; Duke; Dominion; Constellation; RWE; Iberdrola; Enel; Ørsted; Statkraft; Vattenfall; Fortum; NTPC; Tata Power; Adani Energy</td><td>Mixed</td><td>Power/PPAs</td><td>Medium</td><td>Large/Mega</td></tr>
+            <tr><td>On‑site & storage</td><td>Bloom; GE Vernova; Siemens Energy; Cummins; Caterpillar; Tesla; CATL; BYD; LGES; Fluence; Wärtsilä; Powin</td><td>Mixed</td><td>On‑site/batteries</td><td>Medium</td><td>Large/Mid</td></tr>
+            <tr><td>Grid gear</td><td>Hitachi Energy; Siemens Energy; GE Vernova; Schneider; Eaton; ABB</td><td>Listed</td><td>Transformers/switchgear</td><td>High</td><td>Large</td></tr>
+            <tr><td>Cooling majors</td><td>Vertiv; Schneider; Johnson Controls; Honeywell; Carrier; Stulz; Munters</td><td>Mixed</td><td>Thermal systems</td><td>High</td><td>Large/Mid</td></tr>
+            <tr><td>Water & environment</td><td>Ecolab; Veolia; Xylem</td><td>Listed</td><td>Treatment/analytics</td><td>Medium</td><td>Large/Mid</td></tr>
+            <tr><td>Frameworks/compilers</td><td>PyTorch; TensorFlow; JAX</td><td>Listed parents</td><td>Training frameworks</td><td>High</td><td>—</td></tr>
+            <tr><td>Serving & kernels</td><td>Triton/TensorRT‑LLM; vLLM; DeepSpeed; Megatron‑LM</td><td>Mixed</td><td>Serving/training efficiency</td><td>High</td><td>—</td></tr>
+            <tr><td>Retrieval & vectors</td><td>LangChain; LlamaIndex; Milvus/Zilliz; Weaviate; Pinecone; Qdrant; Elastic; pgvector; Redis</td><td>Mixed</td><td>Retrieval/vector DBs</td><td>High</td><td>Mid</td></tr>
+            <tr><td>Observability/ML ops</td><td>W&B; MLflow; Arize; WhyLabs; Seldon; Tecton</td><td>Mixed</td><td>Ops/monitoring</td><td>Medium</td><td>Mid</td></tr>
+            <tr><td>Data & RLHF</td><td>Common Crawl; LAION; The Pile; Dolma; Scale; Surge; Appen; iMerit; Sama; Gretel; Mostly AI</td><td>Mixed</td><td>Open/licensed/human/synthetic</td><td>Medium</td><td>Mid</td></tr>
+            <tr><td>Model/API & GPU clouds</td><td>OpenAI; Anthropic; Google; Microsoft; xAI; Mistral; DeepSeek; CoreWeave; Lambda; Crusoe; Voltage Park</td><td>Mixed</td><td>LLMs/APIs/GPU clouds</td><td>Very high</td><td>—</td></tr>
+            <tr><td>China & sovereign</td><td>SMIC; YMTC; CXMT; Huawei Ascend; Biren; Cambricon; G42; Saudi projects</td><td>Mixed</td><td>Local ecosystems</td><td>High</td><td>Large/Mid</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>ROI Levers — Plain English</h2>
+      <ul>
+        <li>Power: cheaper, steadier electricity lowers cost per token materially.</li>
+        <li>Serving efficiency: better kernels/batching increase tokens/sec and cut payback time.</li>
+        <li>Optics: lower cost per bit and power per bit remove cluster bottlenecks.</li>
+        <li>HBM: yield and capacity ease accelerator pricing and delivery times.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Glossary</h2>
+      <div class="grid3">
+        <div>
+          <h3>ABF</h3><p>Ajinomoto Build‑up Film; resin for high‑density chip substrates.</p>
+          <h3>HBM</h3><p>High‑Bandwidth Memory; stacked DRAM placed close to compute.</p>
+          <h3>CoWoS / SoIC</h3><p>Advanced packaging to mount dies side‑by‑side/stacked.</p>
+          <h3>Substrate</h3><p>Layered board inside a package routing thousands of connections.</p>
+        </div>
+        <div>
+          <h3>PUE</h3><p>Power Usage Effectiveness; ratio of total facility power to IT power.</p>
+          <h3>RDHX</h3><p>Rear‑Door Heat Exchanger; cools hot air at rack exit.</p>
+          <h3>PAM4</h3><p>Four-level signaling used to reach 400/800 G in optics/electrical links.</p>
+          <h3>DSP (optics)</h3><p>Signal processor inside an optical module that cleans/decodes high‑speed signals.</p>
+        </div>
+        <div>
+          <h3>IRU</h3><p>Indefeasible Right of Use; long‑term right to use fiber capacity.</p>
+          <h3>SMR</h3><p>Small Modular Reactor; factory‑built nuclear units for faster deployment.</p>
+          <h3>Vector DB</h3><p>Database that stores embeddings and finds similar items quickly.</p>
+          <h3>MoE</h3><p>Mixture of Experts; model activates only parts of the network per query.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
